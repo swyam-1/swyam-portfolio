@@ -1,432 +1,624 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Swyam Shukla | Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-</head>
-<body>
-
-  <!-- Loader -->
-  <div id="loader">
-    <div class="loader-inner">
-      <span class="loader-letter">S</span>
-      <span class="loader-dot"></span>
-    </div>
-  </div>
-
-  <!-- Background -->
-  <div class="bg-blobs">
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
-    <div class="blob blob-3"></div>
-  </div>
-  <canvas id="particles"></canvas>
-
-  <!-- Navbar -->
-  <nav id="navbar">
-    <div class="nav-container">
-      <a href="#hero" class="nav-logo">SS<span>.</span></a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#skills" class="nav-link">Skills</a></li>
-        <li><a href="#projects" class="nav-link">Projects</a></li>
-        <li><a href="#internship" class="nav-link">Experience</a></li>
-        <li><a href="#education" class="nav-link">Education</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
-      </ul>
-      <button class="hamburger" id="hamburger" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- Hero -->
-  <section id="hero">
-    <div class="hero-content">
-      <p class="hero-eyebrow reveal">Hello, I'm</p>
-      <h1 class="hero-name reveal">Swyam<br /><span>Shukla</span></h1>
-      <div class="hero-role reveal">
-        <span class="typing-text" id="typingText"></span><span class="cursor">|</span>
-      </div>
-      <p class="hero-intro reveal">Passionate about data analysis, visualization,<br class="br-desk" /> and modern web development.</p>
-      <div class="hero-btns reveal">
-        <a href="Swyam_resume.pdf" download class="btn btn-primary"><i class="fa-solid fa-download"></i> Download Resume</a>
-        <a href="#contact" class="btn btn-outline">Contact Me <i class="fa-solid fa-arrow-right"></i></a>
-      </div>
-      <div class="hero-scroll reveal">
-        <div class="scroll-indicator"><span></span></div>
-        <p>Scroll to explore</p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Swyam Shukla | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Loader -->
+    <div id="loader">
+      <div class="loader-inner">
+        <span class="loader-letter">S</span>
+        <span class="loader-dot"></span>
       </div>
     </div>
-    <div class="hero-visual reveal">
-      <div class="hero-card">
-        <div class="hero-avatar">
-          <div class="avatar-ring"></div>
-          <div class="avatar-initials"></div>
-        </div>
-        <div class="hero-tags">
-          <span class="tag tag-1"><i class="fa-solid fa-chart-bar"></i> Data Analyst</span>
-          <span class="tag tag-2"><i class="fa-solid fa-code"></i> Web Dev</span>
-          <span class="tag tag-3"><i class="fa-solid fa-graduation-cap"></i> MCA</span>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- Stats -->
-  <section id="stats">
-    <div class="container">
-      <div class="stats-grid">
-        <div class="stat-item reveal">
-          <span class="stat-num" data-target="7">0</span>
-          <span class="stat-plus">+</span>
-          <p>Skills Mastered</p>
-        </div>
-        <div class="stat-item reveal">
-          <span class="stat-num" data-target="3">0</span>
-          <span class="stat-plus">+</span>
-          <p>Projects Built</p>
-        </div>
-        <div class="stat-item reveal">
-          <span class="stat-num" data-target="1">0</span>
-          <span class="stat-plus"></span>
-          <p>Internship</p>
-        </div>
-        <div class="stat-item reveal">
-          <span class="stat-num" data-target="100">0</span>
-          <span class="stat-plus">%</span>
-          <p>Dedication</p>
-        </div>
-      </div>
+    <!-- Background -->
+    <div class="bg-blobs">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
     </div>
-  </section>
+    <canvas id="particles"></canvas>
 
-  <!-- About -->
-  <section id="about">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">Who I Am</span>
-        <h2 class="section-title">About <span>Me</span></h2>
+    <!-- Navbar -->
+    <nav id="navbar">
+      <div class="nav-container">
+        <a href="#hero" class="nav-logo">SS<span>.</span></a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#internship" class="nav-link">Experience</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
       </div>
-      <div class="about-grid">
-        <div class="about-text reveal">
-          <p>I'm <strong>Swyam Shukla</strong>, an MCA student with a strong passion for technology, data analytics, and modern web development. I believe in the power of data to tell compelling stories and drive meaningful decisions.</p>
-          <p>As a quick learner and a dedicated team player, I thrive in collaborative environments that challenge me to think critically and grow continuously. My adaptive mindset and confident approach help me embrace new technologies and take on complex problems head-on.</p>
-          <p>Currently seeking opportunities where I can apply my technical skills, contribute to impactful projects, and build a career at the intersection of data and development.</p>
-          <div class="about-pills">
-            <span class="pill"><i class="fa-solid fa-bolt"></i> Quick Learner</span>
-            <span class="pill"><i class="fa-solid fa-users"></i> Team Player</span>
-            <span class="pill"><i class="fa-solid fa-shield-halved"></i> Adaptive</span>
-            <span class="pill"><i class="fa-solid fa-star"></i> Passionate</span>
+    </nav>
+
+    <!-- Hero -->
+    <section id="hero">
+      <div class="hero-content">
+        <p class="hero-eyebrow reveal">Hello, I'm</p>
+        <h1 class="hero-name reveal">Swyam<br /><span>Shukla</span></h1>
+        <div class="hero-role reveal">
+          <span class="typing-text" id="typingText"></span
+          ><span class="cursor">|</span>
+        </div>
+        <p class="hero-intro reveal">
+          Passionate about data analysis, visualization,<br class="br-desk" />
+          and modern web development.
+        </p>
+        <div class="hero-btns reveal">
+          <a href="Swyam_resume.pdf" download class="btn btn-primary"
+            ><i class="fa-solid fa-download"></i> Download Resume</a
+          >
+          <a href="#contact" class="btn btn-outline"
+            >Contact Me <i class="fa-solid fa-arrow-right"></i
+          ></a>
+        </div>
+        <div class="hero-scroll reveal">
+          <div class="scroll-indicator"><span></span></div>
+          <p>Scroll to explore</p>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-card">
+          <div class="hero-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-initials"></div>
           </div>
-        </div>
-        <div class="about-card-wrap reveal">
-          <div class="about-info-card glass-card">
-            <div class="info-row">
-              <i class="fa-solid fa-user-graduate"></i>
-              <div>
-                <p class="info-label">Degree</p>
-                <p class="info-value">Master of Computer Applications (MCA)</p>
-              </div>
-            </div>
-            <div class="info-row">
-              <i class="fa-solid fa-location-dot"></i>
-              <div>
-                <p class="info-label">Location</p>
-                <p class="info-value">Greater Noida, U.P.</p>
-              </div>
-            </div>
-            <div class="info-row">
-              <i class="fa-solid fa-envelope"></i>
-              <div>
-                <p class="info-label">Email</p>
-                <p class="info-value">Swyamshukla263@gmail.com</p>
-              </div>
-            </div>
-            <div class="info-row">
-              <i class="fa-solid fa-phone"></i>
-              <div>
-                <p class="info-label">Phone</p>
-                <p class="info-value">+91 88531 41149</p>
-              </div>
-            </div>
-            <div class="info-row">
-              <i class="fa-solid fa-circle-check"></i>
-              <div>
-                <p class="info-label">Status</p>
-                <p class="info-value available">Available for Opportunities</p>
-              </div>
-            </div>
+          <div class="hero-tags">
+            <span class="tag tag-1"
+              ><i class="fa-solid fa-chart-bar"></i> Data Analyst</span
+            >
+            <span class="tag tag-2"
+              ><i class="fa-solid fa-code"></i> Web Dev</span
+            >
+            <span class="tag tag-3"
+              ><i class="fa-solid fa-graduation-cap"></i> MCA</span
+            >
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Skills -->
-  <section id="skills">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">What I Know</span>
-        <h2 class="section-title">My <span>Skills</span></h2>
+    <!-- Stats -->
+    <section id="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <span class="stat-num" data-target="7">0</span>
+            <span class="stat-plus">+</span>
+            <p>Skills Mastered</p>
+          </div>
+          <div class="stat-item reveal">
+            <span class="stat-num" data-target="3">0</span>
+            <span class="stat-plus">+</span>
+            <p>Projects Built</p>
+          </div>
+          <div class="stat-item reveal">
+            <span class="stat-num" data-target="1">0</span>
+            <span class="stat-plus"></span>
+            <p>Internship</p>
+          </div>
+          <div class="stat-item reveal">
+            <span class="stat-num" data-target="100">0</span>
+            <span class="stat-plus">%</span>
+            <p>Dedication</p>
+          </div>
+        </div>
       </div>
-      <div class="skills-grid">
+    </section>
 
-        <div class="skill-card glass-card reveal" data-delay="0">
-          <div class="skill-icon" style="--c:#3776AB"><i class="fa-brands fa-python"></i></div>
-          <h3>Python</h3>
-          <p>Scripting, automation & data workflows</p>
-          <div class="skill-bar-wrap"><div class="skill-bar" data-width="85"><div class="skill-fill"></div></div><span class="skill-pct">85%</span></div>
+    <!-- About -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Who I Am</span>
+          <h2 class="section-title">About <span>Me</span></h2>
         </div>
-
-        <div class="skill-card glass-card reveal" data-delay="80">
-          <div class="skill-icon" style="--c:#E44D26"><i class="fa-brands fa-html5"></i></div>
-          <h3>HTML & CSS</h3>
-          <p>Responsive design & modern layouts</p>
-          <div class="skill-bar-wrap"><div class="skill-bar" data-width="90"><div class="skill-fill"></div></div><span class="skill-pct">90%</span></div>
-        </div>
-
-        <div class="skill-card glass-card reveal" data-delay="160">
-          <div class="skill-icon" style="--c:#F2C94C"><i class="fa-solid fa-chart-pie"></i></div>
-          <h3>Power BI</h3>
-          <p>Interactive dashboards & reporting</p>
-          <div class="skill-bar-wrap"><div class="skill-bar" data-width="80"><div class="skill-fill"></div></div><span class="skill-pct">80%</span></div>
-        </div>
-
-        <div class="skill-card glass-card reveal" data-delay="240">
-          <div class="skill-icon" style="--c:#4DABCF"><i class="fa-solid fa-table-cells"></i></div>
-          <h3>NumPy & Pandas</h3>
-          <p>Data manipulation & analysis</p>
-          <div class="skill-bar-wrap"><div class="skill-bar" data-width="82"><div class="skill-fill"></div></div><span class="skill-pct">82%</span></div>
-        </div>
-
-        <div class="skill-card glass-card reveal" data-delay="320">
-          <div class="skill-icon" style="--c:#6C63FF"><i class="fa-solid fa-chart-line"></i></div>
-          <h3>Data Analysis</h3>
-          <p>Visualization, insights & storytelling</p>
-          <div class="skill-bar-wrap"><div class="skill-bar" data-width="88"><div class="skill-fill"></div></div><span class="skill-pct">88%</span></div>
-        </div>
-
-        <div class="skill-card glass-card reveal" data-delay="400">
-          <div class="skill-icon" style="--c:#00758F"><i class="fa-solid fa-database"></i></div>
-          <h3>MySQL</h3>
-          <p>Database design, queries & joins</p>
-          <div class="skill-bar-wrap"><div class="skill-bar" data-width="78"><div class="skill-fill"></div></div><span class="skill-pct">78%</span></div>
-        </div>
-
-        <div class="skill-card glass-card reveal" data-delay="480">
-          <div class="skill-icon" style="--c:#A8B9CC"><i class="fa-solid fa-microchip"></i></div>
-          <h3>C & C++</h3>
-          <p>Programming fundamentals & OOP</p>
-          <div class="skill-bar-wrap"><div class="skill-bar" data-width="75"><div class="skill-fill"></div></div><span class="skill-pct">75%</span></div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects -->
-  <section id="projects">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">What I've Built</span>
-        <h2 class="section-title">My <span>Projects</span></h2>
-      </div>
-      <div class="projects-grid">
-        <div class="project-card glass-card reveal">
-          <div class="project-img">
-            <div class="project-mockup">
-              <div class="pm-bar"></div>
-              <div class="pm-body">
-                <div class="pm-row w60"></div>
-                <div class="pm-row w80"></div>
-                <div class="pm-row w40"></div>
-                <div class="pm-grid">
-                  <div class="pm-box"></div>
-                  <div class="pm-box"></div>
-                  <div class="pm-box"></div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm <strong>Swyam Shukla</strong>, an MCA student with a strong
+              passion for technology, data analytics, and modern web
+              development. I believe in the power of data to tell compelling
+              stories and drive meaningful decisions.
+            </p>
+            <p>
+              As a quick learner and a dedicated team player, I thrive in
+              collaborative environments that challenge me to think critically
+              and grow continuously. My adaptive mindset and confident approach
+              help me embrace new technologies and take on complex problems
+              head-on.
+            </p>
+            <p>
+              Currently seeking opportunities where I can apply my technical
+              skills, contribute to impactful projects, and build a career at
+              the intersection of data and development.
+            </p>
+            <div class="about-pills">
+              <span class="pill"
+                ><i class="fa-solid fa-bolt"></i> Quick Learner</span
+              >
+              <span class="pill"
+                ><i class="fa-solid fa-users"></i> Team Player</span
+              >
+              <span class="pill"
+                ><i class="fa-solid fa-shield-halved"></i> Adaptive</span
+              >
+              <span class="pill"
+                ><i class="fa-solid fa-star"></i> Passionate</span
+              >
+            </div>
+          </div>
+          <div class="about-card-wrap reveal">
+            <div class="about-info-card glass-card">
+              <div class="info-row">
+                <i class="fa-solid fa-user-graduate"></i>
+                <div>
+                  <p class="info-label">Degree</p>
+                  <p class="info-value">
+                    Master of Computer Applications (MCA)
+                  </p>
+                </div>
+              </div>
+              <div class="info-row">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <p class="info-label">Location</p>
+                  <p class="info-value">Greater Noida, U.P.</p>
+                </div>
+              </div>
+              <div class="info-row">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <p class="info-label">Email</p>
+                  <p class="info-value">Swyamshukla263@gmail.com</p>
+                </div>
+              </div>
+              <div class="info-row">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <p class="info-label">Phone</p>
+                  <p class="info-value">+91 88531 41149</p>
+                </div>
+              </div>
+              <div class="info-row">
+                <i class="fa-solid fa-circle-check"></i>
+                <div>
+                  <p class="info-label">Status</p>
+                  <p class="info-value available">
+                    Available for Opportunities
+                  </p>
                 </div>
               </div>
             </div>
-            <div class="project-overlay">
-              <a href="#" class="overlay-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What I Know</span>
+          <h2 class="section-title">My <span>Skills</span></h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card glass-card reveal" data-delay="0">
+            <div class="skill-icon" style="--c: #3776ab">
+              <i class="fa-brands fa-python"></i>
+            </div>
+            <h3>Python</h3>
+            <p>Scripting, automation & data workflows</p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="85">
+                <div class="skill-fill"></div>
+              </div>
+              <span class="skill-pct">85%</span>
             </div>
           </div>
-          <div class="project-body">
-            <div class="project-tags">
-              <span>PHP</span><span>MySQL</span><span>HTML/CSS</span><span>JavaScript</span>
+
+          <div class="skill-card glass-card reveal" data-delay="80">
+            <div class="skill-icon" style="--c: #e44d26">
+              <i class="fa-brands fa-html5"></i>
             </div>
-            <h3>Wedding Management System</h3>
-            <p>A full-featured web-based wedding management platform with dedicated admin and user panels. Built with PHP, HTML, CSS, JavaScript, and MySQL — managing bookings, vendors, events, and guest lists seamlessly.</p>
-            <div class="project-links">
-              <a href="#" class="link-pill"><i class="fa-brands fa-github"></i> GitHub</a>
-              <a href="#" class="link-pill link-live"><i class="fa-solid fa-globe"></i> Live Demo</a>
+            <h3>HTML & CSS</h3>
+            <p>Responsive design & modern layouts</p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="90">
+                <div class="skill-fill"></div>
+              </div>
+              <span class="skill-pct">90%</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass-card reveal" data-delay="160">
+            <div class="skill-icon" style="--c: #f2c94c">
+              <i class="fa-solid fa-chart-pie"></i>
+            </div>
+            <h3>Power BI</h3>
+            <p>Interactive dashboards & reporting</p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="80">
+                <div class="skill-fill"></div>
+              </div>
+              <span class="skill-pct">80%</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass-card reveal" data-delay="240">
+            <div class="skill-icon" style="--c: #4dabcf">
+              <i class="fa-solid fa-table-cells"></i>
+            </div>
+            <h3>NumPy & Pandas</h3>
+            <p>Data manipulation & analysis</p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="82">
+                <div class="skill-fill"></div>
+              </div>
+              <span class="skill-pct">82%</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass-card reveal" data-delay="320">
+            <div class="skill-icon" style="--c: #6c63ff">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <h3>Data Analysis</h3>
+            <p>Visualization, insights & storytelling</p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="88">
+                <div class="skill-fill"></div>
+              </div>
+              <span class="skill-pct">88%</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass-card reveal" data-delay="400">
+            <div class="skill-icon" style="--c: #00758f">
+              <i class="fa-solid fa-database"></i>
+            </div>
+            <h3>MySQL</h3>
+            <p>Database design, queries & joins</p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="78">
+                <div class="skill-fill"></div>
+              </div>
+              <span class="skill-pct">78%</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass-card reveal" data-delay="480">
+            <div class="skill-icon" style="--c: #a8b9cc">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <h3>C & C++</h3>
+            <p>Programming fundamentals & OOP</p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="75">
+                <div class="skill-fill"></div>
+              </div>
+              <span class="skill-pct">75%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What I've Built</span>
+          <h2 class="section-title">My <span>Projects</span></h2>
+        </div>
+        <div class="projects-grid">
+          <div class="project-card glass-card reveal">
+            <div class="project-img">
+              <div class="project-mockup">
+                <img src="project1.png" alt="">
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="overlay-btn"
+                  ><i class="fa-solid fa-arrow-up-right-from-square"></i> View
+                  Project</a
+                >
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>NumPy</span>
+                <span>Matplotlib</span>
+                <span>Seaborn</span>
+              </div>
+
+              <h3>Customer Churn Analysis</h3>
+
+              <p>
+                A data analysis and visualization project focused on identifying
+                customer churn patterns using Python libraries. Performed data cleaning, exploratory data analysis
+                (EDA), feature engineering, and visualization to uncover
+                customer behavior, retention trends, and key factors affecting
+                churn.
+              </p>
+
+              <div class="project-links">
+                <a href="https://github.com/swyam-1/customer_churn_prediction" class="link-pill">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+
+                <a href="https://customerchurnprediction-iytfmslqszrjbmehtunl4y.streamlit.app/" class="link-pill link-live">
+                  <i class="fa-solid fa-chart-line"></i> View Project
+                </a>
+              </div>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Internship -->
-  <section id="internship">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">Experience</span>
-        <h2 class="section-title">My <span>Internship</span></h2>
-      </div>
-      <div class="exp-card glass-card reveal">
-        <div class="exp-icon"><i class="fa-solid fa-laptop-code"></i></div>
-        <div class="exp-body">
-          <div class="exp-header">
-            <div>
-              <h3>Web Development Intern</h3>
-              <p class="exp-company"><i class="fa-solid fa-building"></i> Techno Hack Pvt. Limited</p>
-            </div>
-            <span class="exp-badge">Internship</span>
-          </div>
-          <ul class="exp-points">
-            <li>Developed and maintained web pages using HTML, CSS, and JavaScript</li>
-            <li>Collaborated with the team to build responsive, user-friendly interfaces</li>
-            <li>Gained hands-on experience with real-world web development workflows</li>
-            <li>Applied best practices in code structure, performance, and accessibility</li>
-          </ul>
+    <!-- Internship -->
+    <section id="internship">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Experience</span>
+          <h2 class="section-title">My <span>Internship</span></h2>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Education -->
-  <section id="education">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">My Journey</span>
-        <h2 class="section-title">My <span>Education</span></h2>
-      </div>
-      <div class="timeline">
-
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
-          <div class="timeline-card glass-card">
-            <div class="tl-badge">Current</div>
-            <h3>Master of Computer Applications (MCA)</h3>
-            <p class="tl-school"><i class="fa-solid fa-university"></i> Currently Pursuing</p>
-            <p class="tl-year"><i class="fa-regular fa-calendar"></i> 2023 – Present</p>
-            <p class="tl-desc">Pursuing MCA with a focus on data analytics, software development, and modern programming paradigms. Building expertise in Python, databases, and web technologies.</p>
+        <div class="exp-card glass-card reveal">
+          <div class="exp-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <div class="exp-body">
+            <div class="exp-header">
+              <div>
+                <h3>Web Development Intern</h3>
+                <p class="exp-company">
+                  <i class="fa-solid fa-building"></i> Techno Hack Pvt. Limited
+                </p>
+              </div>
+              <span class="exp-badge">Internship</span>
+            </div>
+            <ul class="exp-points">
+              <li>
+                Developed and maintained web pages using HTML, CSS, and
+                JavaScript
+              </li>
+              <li>
+                Collaborated with the team to build responsive, user-friendly
+                interfaces
+              </li>
+              <li>
+                Gained hands-on experience with real-world web development
+                workflows
+              </li>
+              <li>
+                Applied best practices in code structure, performance, and
+                accessibility
+              </li>
+            </ul>
           </div>
         </div>
-
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"><i class="fa-solid fa-book-open"></i></div>
-          <div class="timeline-card glass-card">
-            <h3>Bachelor of Computer Applications (BCA)</h3>
-            <p class="tl-school"><i class="fa-solid fa-university"></i> University, U.P.</p>
-            <p class="tl-year"><i class="fa-regular fa-calendar"></i> 2020 – 2023</p>
-            <p class="tl-desc">Completed BCA with strong foundations in programming, databases, networking, and software engineering principles.</p>
-          </div>
-        </div>
-
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
-          <div class="timeline-card glass-card">
-            <h3>Higher Secondary Education (12th)</h3>
-            <p class="tl-school"><i class="fa-solid fa-university"></i> U.P. Board</p>
-            <p class="tl-year"><i class="fa-regular fa-calendar"></i> 2019 – 2020</p>
-            <p class="tl-desc">Completed 12th with a science background, laying the groundwork for a career in technology and computing.</p>
-          </div>
-        </div>
-
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Contact -->
-  <section id="contact">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">Get In Touch</span>
-        <h2 class="section-title">Contact <span>Me</span></h2>
-      </div>
-      <div class="contact-grid">
-        <div class="contact-info reveal">
-          <p class="contact-desc">I'm open to internships, project collaborations, and full-time opportunities. Feel free to reach out — I'd love to connect!</p>
-          <div class="contact-items">
-            <a href="tel:8853141149" class="contact-item glass-card">
-              <div class="ci-icon"><i class="fa-solid fa-phone"></i></div>
-              <div><p class="ci-label">Phone</p><p class="ci-val">+91 88531 41149</p></div>
-            </a>
-            <a href="mailto:Swyamshukla263@gmail.com" class="contact-item glass-card">
-              <div class="ci-icon"><i class="fa-solid fa-envelope"></i></div>
-              <div><p class="ci-label">Email</p><p class="ci-val">Swyamshukla263@gmail.com</p></div>
-            </a>
-            <div class="contact-item glass-card">
-              <div class="ci-icon"><i class="fa-solid fa-location-dot"></i></div>
-              <div><p class="ci-label">Location</p><p class="ci-val">Greater Noida, U.P.</p></div>
+    <!-- Education -->
+    <section id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">My Journey</span>
+          <h2 class="section-title">My <span>Education</span></h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="tl-badge">Current</div>
+              <h3>Master of Computer Applications (MCA)</h3>
+              <p class="tl-school">
+                <i class="fa-solid fa-university"></i> Currently Pursuing
+              </p>
+              <p class="tl-year">
+                <i class="fa-regular fa-calendar"></i> 2025 – Present
+              </p>
+              <p class="tl-desc">
+                Pursuing MCA with a focus on data analytics, software
+                development, and modern programming paradigms. Building
+                expertise in Python, databases, and web technologies.
+              </p>
             </div>
           </div>
-          <div class="social-links">
-            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-            <a href="#" class="social-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-            <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-            <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot">
+              <i class="fa-solid fa-book-open"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <p class="tl-school">
+                <i class="fa-solid fa-university"></i> University, U.P.
+              </p>
+              <p class="tl-year">
+                <i class="fa-regular fa-calendar"></i> 2022 – 2025
+              </p>
+              <p class="tl-desc">
+                Completed BCA with strong foundations in programming, databases,
+                networking, and software engineering principles.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
+            <div class="timeline-card glass-card">
+              <h3>Higher Secondary Education (12th)</h3>
+              <p class="tl-school">
+                <i class="fa-solid fa-university"></i> U.P. Board
+              </p>
+              <p class="tl-year">
+                <i class="fa-regular fa-calendar"></i> 2020 – 2022
+              </p>
+              <p class="tl-desc">
+                Completed 12th with a science background, laying the groundwork
+                for a career in technology and computing.
+              </p>
+            </div>
           </div>
         </div>
-        <div class="contact-form-wrap reveal">
-          <form class="contact-form glass-card" id="contactForm">
-            <h3>Send a Message</h3>
-            <div class="form-group">
-              <label for="name">Your Name</label>
-              <input type="text" id="name" placeholder="John Doe" required />
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Contact <span>Me</span></h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="contact-desc">
+              I'm open to internships, project collaborations, and full-time
+              opportunities. Feel free to reach out — I'd love to connect!
+            </p>
+            <div class="contact-items">
+              <a href="tel:8853141149" class="contact-item glass-card">
+                <div class="ci-icon"><i class="fa-solid fa-phone"></i></div>
+                <div>
+                  <p class="ci-label">Phone</p>
+                  <p class="ci-val">+91 88531 41149</p>
+                </div>
+              </a>
+              <a
+                href="mailto:Swyamshukla263@gmail.com"
+                class="contact-item glass-card"
+              >
+                <div class="ci-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <p class="ci-label">Email</p>
+                  <p class="ci-val">Swyamshukla263@gmail.com</p>
+                </div>
+              </a>
+              <div class="contact-item glass-card">
+                <div class="ci-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <p class="ci-label">Location</p>
+                  <p class="ci-val">Greater Noida, U.P.</p>
+                </div>
+              </div>
             </div>
-            <div class="form-group">
-              <label for="email">Email Address</label>
-              <input type="email" id="email" placeholder="john@email.com" required />
+            <div class="social-links">
+              <a href="#" class="social-btn" aria-label="LinkedIn"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a href="#" class="social-btn" aria-label="GitHub"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+              <a href="#" class="social-btn" aria-label="Twitter"
+                ><i class="fa-brands fa-x-twitter"></i
+              ></a>
+              <a href="#" class="social-btn" aria-label="Instagram"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
             </div>
-            <div class="form-group">
-              <label for="subject">Subject</label>
-              <input type="text" id="subject" placeholder="Project Collaboration" />
-            </div>
-            <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary full-width">
-              <i class="fa-solid fa-paper-plane"></i> Send Message
-            </button>
-          </form>
+          </div>
+          <div class="contact-form-wrap reveal">
+            <form class="contact-form glass-card" id="contactForm">
+              <h3>Send a Message</h3>
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="FULL NAME" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="ABC@email.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input
+                  type="text"
+                  id="subject"
+                  placeholder="Project Collaboration"
+                />
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  rows="5"
+                  placeholder="Tell me about your project or opportunity..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary full-width">
+                <i class="fa-solid fa-paper-plane"></i> Send Message
+              </button>
+            </form>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Footer -->
-  <footer id="footer">
-    <div class="footer-container">
-      <div class="footer-top">
-        <a href="#hero" class="footer-logo">SS<span>.</span></a>
-        <p>Crafting meaningful digital experiences — one line of code at a time.</p>
-      </div>
-      <div class="footer-divider"></div>
-      <div class="footer-bottom">
-        <p>© 2024 Swyam Shukla. All rights reserved.</p>
-        <div class="footer-socials">
-          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+    <!-- Footer -->
+    <footer id="footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <a href="#hero" class="footer-logo">SS<span>.</span></a>
+          <p>
+            Crafting meaningful digital experiences — one line of code at a
+            time.
+          </p>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="footer-bottom">
+          <p>© 2024 Swyam Shukla. All rights reserved.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="LinkedIn"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+            <a href="#" aria-label="GitHub"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+            <a href="#" aria-label="Twitter"
+              ><i class="fa-brands fa-x-twitter"></i
+            ></a>
+          </div>
         </div>
       </div>
-    </div>
-  </footer>
+    </footer>
 
-  <!-- Back to Top -->
-  <button id="backToTop" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+    <!-- Back to Top -->
+    <button id="backToTop" aria-label="Back to top">
+      <i class="fa-solid fa-chevron-up"></i>
+    </button>
 
-  <script src="script.js"></script>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>
